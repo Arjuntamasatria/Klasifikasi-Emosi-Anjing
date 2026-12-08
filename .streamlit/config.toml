@@ -1,0 +1,12 @@
+[server]
+maxUploadSize = 10  # MB per file
+
+[client]
+toolbarMode = "minimal"
+
+[theme]
+base = "light"
+primaryColor = "#2340A8"
+backgroundColor = "#F7F8FB"
+secondaryBackgroundColor = "#ECEFF7"
+textColor = "#16213E"
